@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SouqStyle Fashion — Modest Luxury, Riyadh</title>
+<meta name="description" content="SouqStyle Fashion Riyadh: luxury abayas, kaftans, modest dresses, hijabs and thobes. Build your outfit, choose size and colour, order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Amiri:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header id="nav">
+  <a class="brand" href="#top">SOUQ<em>style</em><span class="brand-ar" lang="ar">سوق ستايل</span></a>
+  <nav id="nav-links">
+    <a href="#builder">Outfit Builder</a><a href="#collection">Collection</a>
+    <a href="#atelier">Atelier</a><a href="#fitting">Private Fitting</a>
+  </nav>
+  <div class="nav-actions">
+    <button id="cart-btn" aria-label="Open cart">Cart <span id="cart-badge">0</span></button>
+    <button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<div class="hero-pin" id="top">
+  <section class="hero" id="hero">
+    <img class="hero-img" id="hero-img" src="assets/hero.jpg" alt="Woman in an elaborate abaya in the desert at golden hour">
+    <div class="hero-shade" id="hero-shade"></div>
+    <div class="hero-text" id="hero-text">
+      <p class="eyebrow light">Riyadh · Modest Luxury · <span lang="ar">أناقة محتشمة</span></p>
+      <h1>MODESTY,<br>TAILORED <em>like couture.</em></h1>
+      <p class="hero-sub">Abayas, kaftans and evening pieces cut in Riyadh — choose your piece, size and colour, and we finish it by hand.</p>
+      <div class="hero-btns">
+        <a href="#builder" class="btn gold">Build your outfit</a>
+        <a href="#collection" class="btn ghost">View collection</a>
+      </div>
+    </div>
+    <div class="hero-meta" id="hero-meta"><span>King Fahd Road, Riyadh</span><span>Sat–Thu 10:00–22:00</span><span>Demo prices in SAR</span></div>
+  </section>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track">
+  <span>Hand-finished abayas</span><i>◆</i><span lang="ar">عبايات فاخرة</span><i>◆</i><span>Private fittings</span><i>◆</i><span>Free Riyadh delivery over SAR 500</span><i>◆</i><span>Silk hijabs</span><i>◆</i>
+  <span>Hand-finished abayas</span><i>◆</i><span lang="ar">عبايات فاخرة</span><i>◆</i><span>Private fittings</span><i>◆</i><span>Free Riyadh delivery over SAR 500</span><i>◆</i><span>Silk hijabs</span><i>◆</i>
+</div></div>
+
+<section class="builder" id="builder">
+  <div class="sec-head reveal">
+    <p class="eyebrow">Outfit Builder · <span lang="ar">صممي إطلالتك</span></p>
+    <h2>CHOOSE. SIZE. <em>Colour.</em></h2>
+    <p>Pick a piece, then your size and colour. Prices are demo prices in Saudi Riyal (SAR).</p>
+  </div>
+  <div class="builder-grid">
+    <div class="builder-left">
+      <div class="tabs" id="builder-tabs" role="tablist"></div>
+      <div id="builder-list"></div>
+    </div>
+    <aside class="look-panel reveal">
+      <div class="look-arch"><img id="look-img" src="assets/abaya-sand.jpg" alt="Selected outfit piece"></div>
+      <div class="look-info">
+        <p class="look-cat" id="look-cat">Abayas</p>
+        <h3 id="look-name">Sand Embroidered Abaya</h3>
+        <p class="look-desc" id="look-desc"></p>
+        <p class="opt-label">Size <span id="size-note"></span></p>
+        <div class="sizes" id="sizes"></div>
+        <p class="opt-label">Colour — <span id="colour-name"></span></p>
+        <div class="swatches" id="swatches"></div>
+        <div class="look-row">
+          <div class="stepper" aria-label="Quantity">
+            <button id="qty-minus" aria-label="Decrease quantity">−</button>
+            <strong id="qty-val">1</strong>
+            <button id="qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <strong class="look-price" id="look-price">SAR 649</strong>
+        </div>
+        <p class="look-hint" id="look-hint"></p>
+        <button id="add-btn" class="btn gold full">Add to cart</button>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="collection" id="collection">
+  <div class="sec-head row reveal">
+    <div>
+      <p class="eyebrow">The Collection · <span lang="ar">المجموعة</span></p>
+      <h2>THIS SEASON AT <em>SouqStyle</em></h2>
+    </div>
+    <div class="rail-btns">
+      <button id="rail-prev" aria-label="Previous products">←</button>
+      <button id="rail-next" aria-label="Next products">→</button>
+    </div>
+  </div>
+  <div class="tabs" id="rail-tabs"></div>
+  <div class="rail" id="rail"></div>
+  <p class="rail-hint">Drag the rail or use the arrows · Tap a card to style it in the builder</p>
+</section>
+
+<section class="atelier" id="atelier">
+  <div class="atelier-img reveal"><img src="assets/atelier.jpg" alt="Tailor guiding gold fabric through a sewing machine" loading="lazy"></div>
+  <div class="atelier-text reveal">
+    <p class="eyebrow">The Atelier · <span lang="ar">المشغل</span></p>
+    <h2>CUT IN RIYADH.<br><em>Finished by hand.</em></h2>
+    <p>Every SouqStyle piece starts as a bolt of crepe, chiffon or silk georgette in our Riyadh atelier. Embroidery is placed by hand, hems are rolled, and each abaya is pressed and checked before it leaves.</p>
+    <p>Modest never means plain here — it means considered: full coverage, fluid drape, and detail where the light catches it.</p>
+    <div class="stats">
+      <div><strong>12</strong><span>master tailors</span></div>
+      <div><strong>48h</strong><span>Riyadh delivery</span></div>
+      <div><strong>7</strong><span>day easy exchange</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services reveal">
+  <div class="service"><h3>Private fitting</h3><p>A quiet salon, tea, and a stylist who knows the collection by heart.</p></div>
+  <div class="service"><h3>Alterations included</h3><p>Hem and sleeve adjustments free within 14 days of purchase.</p></div>
+  <div class="service"><h3>Across the Kingdom</h3><p>Tracked delivery to Jeddah, Dammam, Makkah and Madinah in 2–4 days.</p></div>
+</section>
+
+<section class="fitting" id="fitting">
+  <div class="fitting-card reveal">
+    <div>
+      <p class="eyebrow">Private Fitting · <span lang="ar">قياس خاص</span></p>
+      <h2>BOOK THE <em>salon.</em></h2>
+      <p>Choose a day and time — we confirm your appointment on WhatsApp. No payment now.</p>
+      <div class="form-grid">
+        <label>Your name<input id="fit-name" type="text" placeholder="e.g. Noura A." autocomplete="name"></label>
+        <label>Day<input id="fit-date" type="date"></label>
+        <label>Time
+          <select id="fit-time"><option>11:00</option><option>13:00</option><option>16:00</option><option>18:00</option><option>20:00</option></select>
+        </label>
+        <label>Interested in
+          <select id="fit-interest"><option>Abayas</option><option>Kaftans &amp; Jalabiya</option><option>Evening gown</option><option>Full outfit styling</option><option>Thobe tailoring</option></select>
+        </label>
+      </div>
+    </div>
+    <aside class="summary">
+      <h3>Appointment summary</h3>
+      <p id="fit-summary">Pick a day to see your summary.</p>
+      <button id="fit-btn" class="btn gold full">Request on WhatsApp</button>
+      <small>The boutique confirms your slot — this only sends a request.</small>
+    </aside>
+  </div>
+</section>
+
+<footer>
+  <p class="foot-brand">SOUQ<em>style</em></p>
+  <p class="foot-ar" lang="ar">أناقة تليق بك</p>
+  <div class="foot-grid">
+    <div><h4>Visit</h4><p>King Fahd Road, Al Olaya<br>Riyadh, Saudi Arabia<br>Sat–Thu 10:00–22:00 · Fri 16:00–22:00</p></div>
+    <div><h4>Contact</h4><p><a href="https://wa.me/923012481127" target="_blank" rel="noopener">WhatsApp +92 301 2481127</a><br><a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a></p></div>
+    <div><h4>Good to know</h4><p>Demo website — prices shown are demo prices in SAR. Orders are confirmed by the boutique on WhatsApp before payment.</p></div>
+  </div>
+  <p class="foot-note">© 2026 SouqStyle Fashion, Riyadh. Crafted with care.</p>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your cart <span lang="ar">سلتك</span></h3><button id="drawer-close" aria-label="Close cart">✕</button></div>
+  <div id="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Subtotal</span><strong id="cart-subtotal">SAR 0</strong></div>
+    <div class="total-row"><span>Delivery (Riyadh)</span><strong id="cart-delivery">—</strong></div>
+    <div class="total-row grand"><span>Total</span><strong id="cart-total">SAR 0</strong></div>
+    <p class="drawer-note" id="delivery-note">Free delivery on orders over SAR 500.</p>
+    <button id="order-btn" class="btn gold full" disabled>Order on WhatsApp</button>
+    <small>Demo prices. The boutique confirms availability and payment on WhatsApp.</small>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
